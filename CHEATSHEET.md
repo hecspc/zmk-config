@@ -55,19 +55,23 @@
 
 ### Combos (press both keys simultaneously on BASE layer)
 
+Combos whose two keys form a common letter pair are guarded with `require-prior-idle-ms`:
+they only arm after ~150ms without typing, so rolling through the pair mid-word types the
+letters instead of firing the combo. Reach for them between words, not inside one.
+
 | Keys | Result | Mnemonic |
 |------|--------|----------|
 | F + J | Caps Word | Inner index fingers |
 | J + K | Escape | Right homerow adjacent |
-| I + O | Tab | Right top row adjacent |
+| I + O | Tab | Right top row adjacent (needs a 150ms typing pause — "io" bigram) |
 | L + ; | Enter | Right homerow adjacent |
 | , + . | Key Repeat | Bottom row adjacent |
 | Z + X | Redo (Cmd+Shift+Z) | Next to undo (hold-Z) |
 | S + D | `[` (left bracket) | Left homerow ring+middle (30ms timeout) |
-| K + L | `]` (right bracket) | Right homerow ring+middle — symmetric with S+D |
+| K + L | `]` (right bracket) | Right homerow ring+middle — symmetric with S+D (needs a 150ms typing pause — "lk" bigram) |
 | Y + U | Ctrl+U (vim scroll up) | Right inner+index (above N+M) |
 | N + M | Ctrl+D (vim scroll down) | Right inner+index (below Y+U) |
-| W + R | Ctrl+W (vim window prefix) | Left ring+index (skip E) |
+| W + R | Ctrl+W (vim window prefix) | Left ring+index (skip E) (needs a 150ms typing pause — "wr" bigram) |
 
 ### Encoders
 
