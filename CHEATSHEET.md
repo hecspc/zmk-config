@@ -79,8 +79,8 @@ letters instead of firing the combo. Reach for them between words, not inside on
 |---------|--------|
 | Left rotate | Volume up/down |
 | Left press | Mute |
-| Right rotate | Page up/down |
-| Right press | Lock screen (1x) / Sleep (2x) |
+| Right rotate | Sonos volume of the selected speaker (Menu Bar Controller for Sonos, Cmd+F12/F11) |
+| Right press | Sonos play/pause (Cmd+F8) |
 
 ### Special keys
 
@@ -341,7 +341,7 @@ Thumb:   ---  ---  ---  ---              Enter  0  0  .  tog NUMPAD
 
 | Layer | Left encoder | Right encoder |
 |-------|-------------|---------------|
-| BASE | Volume | Page Up/Down |
+| BASE | Volume | Sonos volume |
 | SYMBOLS | Ctrl+D/Ctrl+U (vim scroll) | RGB hue |
 | ACTIONS | RGB brightness | RGB saturation |
 | ZOOM | Volume | Page Up/Down |
