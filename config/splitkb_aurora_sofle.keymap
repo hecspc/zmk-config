@@ -520,7 +520,7 @@
                                          &kp LS(LC(LA(E)))  &mo WINDOWS   &lt TMUX LC(A)  &bspc_del      &lt ACTIONS SPACE    &lt SYMBOLS ENTER  &kp TAB  &kp UP_ARROW  &kp LG(LA(I))  &tog ZOOM
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>, <&inc_dec_kp SONOS_VOL_UP SONOS_VOL_DN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>, <&inc_dec_kp SONOS_VOL_DN SONOS_VOL_UP>;
         };
 
         symbols {
