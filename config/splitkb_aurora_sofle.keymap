@@ -67,6 +67,15 @@
         compatible = "zmk,keymap-sensors";
         sensors = <&left_encoder &right_encoder>;
         triggers-per-rotation = <30>;
+
+        left_config {
+            triggers-per-rotation = <30>;
+        };
+
+        // linear encoder: ~2 EC11 steps per detent (144 steps/turn), so 72 = one trigger per click
+        right_config {
+            triggers-per-rotation = <72>;
+        };
     };
 
     behaviors {
