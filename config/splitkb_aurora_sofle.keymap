@@ -72,6 +72,11 @@
 };
 
 / {
+    enc_msc_input_listener {
+        compatible = "zmk,input-listener";
+        device = <&enc_msc>;
+    };
+
     sensors {
         compatible = "zmk,keymap-sensors";
         sensors = <&left_encoder &right_encoder>;
@@ -135,12 +140,27 @@
             tapping-term-ms = <300>;
         };
 
-        // Clockwise scrolls down, like the volume encoder turns it down
+        // Scroll device for the encoder: constant speed, no acceleration, so one
+        // click always sends the same amount. &msc (tuned for held keys) moves
+        // only 0.16 wheel units per 16 ms tick at SCRL_* speed, which rounds to
+        // nothing during a short encoder tap.
+        enc_msc: encoder_mouse_scroll {
+            compatible = "zmk,behavior-input-two-axis";
+            #binding-cells = <1>;
+            x-input-code = <INPUT_REL_HWHEEL>;
+            y-input-code = <INPUT_REL_WHEEL>;
+            time-to-max-speed-ms = <0>;
+            acceleration-exponent = <0>;
+        };
+
+        // One click = one 16 ms tick inside the 20 ms tap: 100 * 16 / 1000 = 1.6,
+        // truncated to 1 wheel notch. Clockwise scrolls down, like the volume
+        // encoder turns it down.
         scroll_encoder: scroll_encoder {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
-            tap-ms = <30>;
+            bindings = <&enc_msc MOVE_Y(-100)>, <&enc_msc MOVE_Y(100)>;
+            tap-ms = <20>;
         };
 
         bspc_del: backspace_delete {
