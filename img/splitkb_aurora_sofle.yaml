@@ -44,7 +44,7 @@ layers:
   - {t: V, h: PASTE}
   - B
   - 🔇
-  - Gui+F8
+  - '&mac_lock'
   - N
   - M
   - ','
@@ -165,8 +165,8 @@ layers:
   - COPY
   - PASTE
   - ''
-  - ''
-  - ''
+  - Gui+F8
+  - {t: ' ', type: trans}
   - ''
   - Gui+Sft+3
   - Gui+Sft+4
