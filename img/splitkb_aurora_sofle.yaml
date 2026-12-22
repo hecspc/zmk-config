@@ -129,7 +129,7 @@ layers:
   - 🛜3
   - 🛜4
   - 🛜5
-  - 🔌
+  - ''
   - {t: WINDOWS, h: toggle}
   - {t: MOUSE, h: toggle}
   - {t: NUMPAD, h: toggle}
@@ -164,10 +164,10 @@ layers:
   - CUT
   - COPY
   - PASTE
-  - RGB HUD
-  - RGB TOG
-  - RGB EFF
-  - RGB HUI
+  - ''
+  - ''
+  - ''
+  - ''
   - Gui+Sft+3
   - Gui+Sft+4
   - Alt+⌫
@@ -176,10 +176,10 @@ layers:
   - {t: ' ', type: trans}
   - {t: ' ', type: trans}
   - {t: ' ', type: trans}
-  - RGB SPD
+  - ''
   - {type: held}
   - {t: ' ', type: trans}
-  - RGB SPI
+  - ''
   - {t: ' ', type: trans}
   - {t: ' ', type: trans}
   - {t: ZOOM, h: toggle}
