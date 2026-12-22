@@ -79,8 +79,10 @@ letters instead of firing the combo. Reach for them between words, not inside on
 |---------|--------|
 | Left rotate | Volume up/down |
 | Left press | Mute |
-| Right rotate | Sonos volume of the selected speaker (Menu Bar Controller for Sonos, Cmd+F12/F11) |
-| Right press | Sonos play/pause (Cmd+F8) |
+| Right rotate | Mouse scroll (clockwise scrolls down) |
+| Right press | Lock screen (Ctrl+Cmd+Q) |
+
+Sonos control lives on the left encoder in the ACTIONS layer (hold Space).
 
 ### Special keys
 
@@ -111,7 +113,7 @@ Bottom:  ~    +    [    ]    %              @    :    ,    .    '
 | Encoder | Action |
 |---------|--------|
 | Left rotate | Ctrl+D/Ctrl+U (vim scroll) |
-| Right rotate | Sonos volume (same as BASE) |
+| Right rotate | Mouse scroll (same as BASE) |
 
 ---
 
@@ -161,7 +163,14 @@ Bottom:  Boot(2x)  Undo  Cut  Copy  Paste
 | C_Prev | Previous track |
 | C_Next | Next track |
 
-The encoders have no ACTIONS bindings: they keep their BASE behavior (volume and Sonos volume).
+### Encoders (ACTIONS layer) — Sonos
+
+| Encoder | Action |
+|---------|--------|
+| Left rotate | Sonos volume of the selected speaker (Menu Bar Controller for Sonos, Cmd+F12/F11) |
+| Left press | Sonos play/pause (Cmd+F8) |
+| Right rotate | Mouse scroll (same as BASE) |
+| Right press | Lock screen (same as BASE) |
 
 ---
 
@@ -331,8 +340,9 @@ Thumb:   ---  ---  ---  ---              Enter  0  0  .  tog NUMPAD
 
 | Layer | Left encoder | Right encoder |
 |-------|-------------|---------------|
-| BASE | Volume | Sonos volume |
-| SYMBOLS | Ctrl+D/Ctrl+U (vim scroll) | Sonos volume |
+| BASE | Volume | Mouse scroll |
+| SYMBOLS | Ctrl+D/Ctrl+U (vim scroll) | Mouse scroll |
+| ACTIONS | Sonos volume | Mouse scroll |
 | ZOOM | Volume | Page Up/Down |
 | MOUSE | Page Up/Down | Page Up/Down |
 | Others | (inherit from below) | (inherit from below) |
