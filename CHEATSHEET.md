@@ -111,14 +111,14 @@ Bottom:  ~    +    [    ]    %              @    :    ,    .    '
 | Encoder | Action |
 |---------|--------|
 | Left rotate | Ctrl+D/Ctrl+U (vim scroll) |
-| Right rotate | RGB hue |
+| Right rotate | Sonos volume (same as BASE) |
 
 ---
 
 ## Layer 2: ACTIONS
 
 > Activated by holding the left inner thumb key (ACTIONS/Space).
-> Navigation, system controls, Bluetooth, RGB, and media.
+> Navigation, system controls, Bluetooth, and media.
 
 ### Right side — Navigation & Media
 
@@ -126,7 +126,7 @@ Bottom:  ~    +    [    ]    %              @    :    ,    .    '
          Navigation                      Extras
 Top:     PgUp   Home    Up     End       Play/Pause   Screenshot options
 Home:    PgDn   Left    Down   Right     Opt+Del      Sleep
-Bottom:  RGB+   Scr3    Scr4   Opt+Bksp  ---          Lock
+Bottom:  ---    Scr3    Scr4   Opt+Bksp  ---          Lock
 ```
 
 | Key | What it does |
@@ -146,7 +146,7 @@ Bottom:  RGB+   Scr3    Scr4   Opt+Bksp  ---          Lock
 Top:     BT_CLR(2x)  BT1  BT2  BT3  BT4  BT5
 Middle:  Quit  Close  Menu  USB  BLE
 Home:    Shift  Ctrl  Alt  Cmd  CapsLock
-Bottom:  Boot(2x)  Undo  Cut  Copy  Paste  HUE-  [TOG]  [EFF]  HUE+
+Bottom:  Boot(2x)  Undo  Cut  Copy  Paste
 ```
 
 **Safety:** BT_CLR and Bootloader require **double-tap** to activate (single tap does nothing).
@@ -155,23 +155,13 @@ Bottom:  Boot(2x)  Undo  Cut  Copy  Paste  HUE-  [TOG]  [EFF]  HUE+
 
 | Key | Toggle |
 |-----|--------|
-| ExtPwr | External power on/off |
 | Win | Toggle WINDOWS layer |
 | Mouse | Toggle MOUSE layer |
 | Numpad | Toggle NUMPAD layer |
 | C_Prev | Previous track |
 | C_Next | Next track |
 
-### RGB controls (ACTIONS layer)
-
-| Control | Action |
-|---------|--------|
-| Left encoder rotate | RGB brightness up/down |
-| Right encoder rotate | RGB saturation up/down |
-| Left encoder press | RGB toggle on/off |
-| Right encoder press | RGB cycle effect |
-| LB5 / RB0 | Hue down / Hue up |
-| Left thumb outer / Right thumb outer | Speed down / Speed up |
+The encoders have no ACTIONS bindings: they keep their BASE behavior (volume and Sonos volume).
 
 ---
 
@@ -342,13 +332,12 @@ Thumb:   ---  ---  ---  ---              Enter  0  0  .  tog NUMPAD
 | Layer | Left encoder | Right encoder |
 |-------|-------------|---------------|
 | BASE | Volume | Sonos volume |
-| SYMBOLS | Ctrl+D/Ctrl+U (vim scroll) | RGB hue |
-| ACTIONS | RGB brightness | RGB saturation |
+| SYMBOLS | Ctrl+D/Ctrl+U (vim scroll) | Sonos volume |
 | ZOOM | Volume | Page Up/Down |
 | MOUSE | Page Up/Down | Page Up/Down |
 | Others | (inherit from below) | (inherit from below) |
 
-> **Note:** RGB underglow auto-turns off when idle to save battery. WS2812 chips draw ~3.6mA quiescent regardless of firmware state. RGB controls are on ACTIONS layer (keys + encoders) and SYMBOLS encoders.
+> **Note:** Both encoders are 30-detent EC11s tuned to one step per click. There is no RGB underglow: the LEDs are removed from both halves.
 
 ## Safety features
 
