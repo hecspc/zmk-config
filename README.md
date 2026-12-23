@@ -1,5 +1,7 @@
 # ZMK Config
 
+ZMK firmware for **Bolboreta**, a splitkb Aurora Sofle (nice!nano v2, nice!view displays) with a 30-detent EC11 encoder on each half and no RGB underglow. See [CHEATSHEET.md](CHEATSHEET.md) for every layer, combo and encoder binding.
+
 ## Keymap
 
 ![Keymap](img/splitkb_aurora_sofle.svg)
