@@ -77,9 +77,9 @@ letters instead of firing the combo. Reach for them between words, not inside on
 
 | Encoder | Action |
 |---------|--------|
-| Left rotate | Volume up/down |
+| Left rotate | Volume (clockwise = up) |
 | Left press | Mute |
-| Right rotate | Mouse scroll (clockwise scrolls down) |
+| Right rotate | Mouse scroll, 3 wheel notches per click (clockwise = down) |
 | Right press | Lock screen (Ctrl+Cmd+Q) |
 
 Sonos control lives on the left encoder in the ACTIONS layer (hold Space).
@@ -112,7 +112,7 @@ Bottom:  ~    +    [    ]    %              @    :    ,    .    '
 
 | Encoder | Action |
 |---------|--------|
-| Left rotate | Ctrl+D/Ctrl+U (vim scroll) |
+| Left rotate | Vim scroll (clockwise = Ctrl+U up, counter-clockwise = Ctrl+D down) |
 | Right rotate | Mouse scroll (same as BASE) |
 
 ---
@@ -167,7 +167,7 @@ Bottom:  Boot(2x)  Undo  Cut  Copy  Paste
 
 | Encoder | Action |
 |---------|--------|
-| Left rotate | Sonos volume of the selected speaker (Menu Bar Controller for Sonos, Cmd+F12/F11) |
+| Left rotate | Sonos volume of the selected speaker (Menu Bar Controller for Sonos; clockwise = up Cmd+F12, counter-clockwise = down Cmd+F11) |
 | Left press | Sonos play/pause (Cmd+F8) |
 | Right rotate | Mouse scroll (same as BASE) |
 | Right press | Lock screen (same as BASE) |
@@ -246,6 +246,8 @@ Bottom:  ---  ---  ---  ---      F1   F2   F3
 
 | Key position | Shortcut | Action |
 |--|--|--|
+| Left encoder rotate | Volume | Clockwise = up |
+| Right encoder rotate | Page Up/Down | Clockwise = Page Up |
 | Left encoder press | Mute (K_MUTE) | Toggle microphone |
 | Right encoder press | Cmd+Shift+A | Toggle audio |
 | Left thumb 1 | Cmd+Shift+S | Screen share |
@@ -338,16 +340,28 @@ Thumb:   ---  ---  ---  ---              Enter  0  0  .  tog NUMPAD
 
 ## Encoders summary by layer
 
+Rotation (what a **clockwise** turn does in brackets):
+
 | Layer | Left encoder | Right encoder |
 |-------|-------------|---------------|
-| BASE | Volume | Mouse scroll |
-| SYMBOLS | Ctrl+D/Ctrl+U (vim scroll) | Mouse scroll |
-| ACTIONS | Sonos volume | Mouse scroll |
-| ZOOM | Volume | Page Up/Down |
-| MOUSE | Page Up/Down | Page Up/Down |
+| BASE | Volume (up) | Mouse scroll, 3 notches per click (down) |
+| SYMBOLS | Vim scroll Ctrl+U/Ctrl+D (Ctrl+U, up) | Mouse scroll (down) |
+| ACTIONS | Sonos volume (up) | Mouse scroll (down) |
+| ZOOM | Volume (up) | Page Up/Down (Page Up) |
+| MOUSE | Page Up/Down (Page Down) | Page Up/Down (Page Down) |
 | Others | (inherit from below) | (inherit from below) |
 
-> **Note:** Both encoders are 30-detent EC11s tuned to one step per click. There is no RGB underglow: the LEDs are removed from both halves.
+Press:
+
+| Layer | Left encoder | Right encoder |
+|-------|-------------|---------------|
+| BASE | Mute | Lock screen (Ctrl+Cmd+Q) |
+| ACTIONS | Sonos play/pause (Cmd+F8) | Lock screen (inherited from BASE) |
+| ZOOM | Toggle microphone (K_MUTE) | Toggle audio (Cmd+Shift+A) |
+| TMUX | Nothing | Nothing |
+| Others | (inherit from below) | (inherit from below) |
+
+> **Note:** Both encoders are 30-detent EC11s (12.5 mm knurled shaft), tuned to one step per click (`steps = <60>`, `triggers-per-rotation = <30>`). `steps` is applied on the half the encoder sits on, so changing it means flashing **both** halves. These encoders fire the *second* sensor binding on a clockwise turn. There is no RGB underglow: the LEDs are removed from both halves.
 
 ## Safety features
 
