@@ -154,12 +154,12 @@
         };
 
         // One click = one 16 ms tick inside the 20 ms tap: 200 * 16 / 1000 = 3.2,
-        // truncated to 3 wheel notches. Clockwise scrolls down, like the volume
-        // encoder turns it down.
+        // truncated to 3 wheel notches. These encoders fire the second binding
+        // on a clockwise turn, so clockwise scrolls down.
         scroll_encoder: scroll_encoder {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&enc_msc MOVE_Y(-200)>, <&enc_msc MOVE_Y(200)>;
+            bindings = <&enc_msc MOVE_Y(200)>, <&enc_msc MOVE_Y(-200)>;
             tap-ms = <20>;
         };
 
